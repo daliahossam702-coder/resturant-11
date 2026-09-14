@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ | Food Lovers</title>
+
+    <link href="./bootstrap.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/faq.css">
+</head>
+
+<body>
+    <header class="main-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <span class="brand-mark">F</span> Food<span> Lovers</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNav">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html#Home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+                        <li class="nav-item"><a class="nav-link" href="book-table.html">Reservation</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="nav-actions">
+                        <button class="icon-btn" type="button" aria-label="Search"><i
+                                class="fa-solid fa-magnifying-glass"></i></button>
+                        <div class="cart-widget">
+                            <button class="icon-btn position-relative" type="button" id="cartBtn" aria-label="Cart">
+                                <i class="fa-solid fa-cart-shopping"></i>
+                                <span class="cart-count">0</span>
+                            </button>
+                            <div class="cart-dropdown" id="cartDropdown"></div>
+                        </div>
+                        <a href="book-table.html" class="btn book-btn">Book a Table</a>
+                        <div id="authArea" class="auth-area"></div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="page-banner">
+        <div class="container position-relative text-center">
+            <span class="eyebrow">GOT QUESTIONS?</span>
+            <h1>Frequently Asked <span>Questions</span></h1>
+            <div class="breadcrumb-nav">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-angle-right"></i>
+                <span>FAQ</span>
+            </div>
+        </div>
+    </section>
+
+    <main class="faq-main">
+        <div class="container">
+
+            <div class="faq-intro text-center">
+                <span class="section-label">Help Center</span>
+                <h2>Everything you need to know</h2>
+                <p class="lead-text">
+                    Can't find the answer you're looking for? Reach out to our
+                    <a href="contact.html">support team</a>.
+                </p>
+            </div>
+
+            <div class="faq-questions">
+
+                    <!-- Reservations -->
+                    <div class="faq-category">
+                        <div class="faq-category-title">
+                            <i class="fa-solid fa-calendar-check"></i>
+                            <h3>Reservations</h3>
+                        </div>
+
+                        <div class="accordion faq-accordion" id="reservationsAccordion">
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="rHeading1">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#rCollapse1" aria-expanded="true" aria-controls="rCollapse1">
+                                        How do I book a table?
+                                    </button>
+                                </h2>
+                                <div id="rCollapse1" class="accordion-collapse collapse show"
+                                    aria-labelledby="rHeading1" data-bs-parent="#reservationsAccordion">
+                                    <div class="accordion-body">
+                                        Simply head to our <a href="book-table.html">Reservation</a> page, fill in
+                                        your name, phone number, email, number of guests, and your preferred date and
+                                        time, then submit the form. You'll see a confirmation message once it's
+                                        booked, and our team may call you to confirm the details.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="rHeading2">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#rCollapse2" aria-expanded="false" aria-controls="rCollapse2">
+                                        Can I cancel or change my reservation?
+                                    </button>
+                                </h2>
+                                <div id="rCollapse2" class="accordion-collapse collapse" aria-labelledby="rHeading2"
+                                    data-bs-parent="#reservationsAccordion">
+                                    <div class="accordion-body">
+                                        Yes. Just give us a call at <strong>01117844364</strong> or send us a message
+                                        through the <a href="contact.html">Contact page</a> with your reservation
+                                        details, and we'll update or cancel it for you. We recommend doing this at
+                                        least 2 hours before your booking time.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="rHeading3">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#rCollapse3" aria-expanded="false" aria-controls="rCollapse3">
+                                        Is there a fee for booking online?
+                                    </button>
+                                </h2>
+                                <div id="rCollapse3" class="accordion-collapse collapse" aria-labelledby="rHeading3"
+                                    data-bs-parent="#reservationsAccordion">
+                                    <div class="accordion-body">
+                                        Not at all. Booking a table through our website is completely free, with no
+                                        deposit or hidden charges required.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="rHeading4">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#rCollapse4" aria-expanded="false" aria-controls="rCollapse4">
+                                        Can I book a table for a large group or event?
+                                    </button>
+                                </h2>
+                                <div id="rCollapse4" class="accordion-collapse collapse" aria-labelledby="rHeading4"
+                                    data-bs-parent="#reservationsAccordion">
+                                    <div class="accordion-body">
+                                        Of course! For groups of 7 or more, or for private events and celebrations,
+                                        please call us directly at <strong>01117844364</strong> so our team can
+                                        arrange the best seating and menu options for your group.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Menu & Orders -->
+                    <div class="faq-category">
+                        <div class="faq-category-title">
+                            <i class="fa-solid fa-utensils"></i>
+                            <h3>Menu &amp; Orders</h3>
+                        </div>
+
+                        <div class="accordion faq-accordion" id="menuAccordion">
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="mHeading1">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#mCollapse1" aria-expanded="false" aria-controls="mCollapse1">
+                                        Do you offer vegetarian or vegan options?
+                                    </button>
+                                </h2>
+                                <div id="mCollapse1" class="accordion-collapse collapse" aria-labelledby="mHeading1"
+                                    data-bs-parent="#menuAccordion">
+                                    <div class="accordion-body">
+                                        Absolutely! Our menu includes a range of fresh, healthy, vegetarian and vegan
+                                        dishes alongside our classic favorites. Check the <a href="menu.html">Menu</a>
+                                        page or ask our staff for recommendations.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="mHeading2">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#mCollapse2" aria-expanded="false" aria-controls="mCollapse2">
+                                        Can I customize my order?
+                                    </button>
+                                </h2>
+                                <div id="mCollapse2" class="accordion-collapse collapse" aria-labelledby="mHeading2"
+                                    data-bs-parent="#menuAccordion">
+                                    <div class="accordion-body">
+                                        Yes, you can add special requests or ingredient changes in the notes field
+                                        when booking or ordering, and our kitchen will do its best to accommodate
+                                        them.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="mHeading3">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#mCollapse3" aria-expanded="false" aria-controls="mCollapse3">
+                                        Do you offer delivery or takeaway?
+                                    </button>
+                                </h2>
+                                <div id="mCollapse3" class="accordion-collapse collapse" aria-labelledby="mHeading3"
+                                    data-bs-parent="#menuAccordion">
+                                    <div class="accordion-body">
+                                        Yes, you can browse our full <a href="menu.html">Menu</a>, add your favorite
+                                        dishes to the cart, and choose either delivery or takeaway at checkout.
+                                        Delivery times may vary depending on your location and how busy the kitchen
+                                        is.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="mHeading4">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#mCollapse4" aria-expanded="false" aria-controls="mCollapse4">
+                                        What payment methods do you accept?
+                                    </button>
+                                </h2>
+                                <div id="mCollapse4" class="accordion-collapse collapse" aria-labelledby="mHeading4"
+                                    data-bs-parent="#menuAccordion">
+                                    <div class="accordion-body">
+                                        We accept cash, credit and debit cards, and most major mobile wallets, whether
+                                        you're dining in, taking away, or ordering delivery.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- General -->
+                    <div class="faq-category">
+                        <div class="faq-category-title">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <h3>General</h3>
+                        </div>
+
+                        <div class="accordion faq-accordion" id="generalAccordion">
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="gHeading1">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#gCollapse1" aria-expanded="false" aria-controls="gCollapse1">
+                                        What are your opening hours?
+                                    </button>
+                                </h2>
+                                <div id="gCollapse1" class="accordion-collapse collapse" aria-labelledby="gHeading1"
+                                    data-bs-parent="#generalAccordion">
+                                    <div class="accordion-body">
+                                        We're open every day, Monday through Sunday, from <strong>10:00 AM to 12:00
+                                            AM</strong>. Our kitchen closes at 11:30 PM, so make sure to place your
+                                        last order a bit before midnight.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="gHeading2">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#gCollapse2" aria-expanded="false" aria-controls="gCollapse2">
+                                        Where are you located?
+                                    </button>
+                                </h2>
+                                <div id="gCollapse2" class="accordion-collapse collapse" aria-labelledby="gHeading2"
+                                    data-bs-parent="#generalAccordion">
+                                    <div class="accordion-body">
+                                        You can find us in New Cairo, Egypt — 5th Settlement. For directions or any
+                                        other questions, feel free to reach out on <strong>01117844364</strong> or
+                                        visit our <a href="contact.html">Contact page</a>.
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="accordion-item faq-item">
+                                <h2 class="accordion-header" id="gHeading3">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#gCollapse3" aria-expanded="false" aria-controls="gCollapse3">
+                                        Do you need an account to book a table?
+                                    </button>
+                                </h2>
+                                <div id="gCollapse3" class="accordion-collapse collapse" aria-labelledby="gHeading3"
+                                    data-bs-parent="#generalAccordion">
+                                    <div class="accordion-body">
+                                        No, you can reserve a table as a guest without creating an account. Signing
+                                        up is optional and simply lets you track your bookings and orders more
+                                        easily.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+            </div>
+
+            <!-- Still need help? full-width banner -->
+            <div class="faq-support-card">
+                <span class="faq-support-blob blob-1"></span>
+                <span class="faq-support-blob blob-2"></span>
+
+                <div class="faq-support-left">
+                    <div class="faq-support-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div>
+                        <h3>Still have questions?</h3>
+                        <p class="muted-text">Can't find the answer you're looking for? Our team is always happy to
+                            help.</p>
+                    </div>
+                </div>
+
+                <div class="faq-support-right">
+                    <a class="faq-contact-row" href="tel:01117844364">
+                        <span class="icon-circle"><i class="fa-solid fa-phone"></i></span>
+                        <span>
+                            <span class="label">Call us</span>
+                            <strong>01117844364</strong>
+                        </span>
+                    </a>
+
+                    <a class="faq-contact-row" href="mailto:hello@foodlovers.com">
+                        <span class="icon-circle"><i class="fa-solid fa-envelope"></i></span>
+                        <span>
+                            <span class="label">Email us</span>
+                            <strong>hello@foodlovers.com</strong>
+                        </span>
+                    </a>
+
+                    <!-- <a href="contact.html" class="faq-support-btn">Contact Us</a> -->
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+                    <a class="navbar-brand footer-brand" href="index.html"><span class="brand-mark">F</span> Food<span>
+                            Lovers</span></a>
+                    <p class="footer-text">Delicious food, warm moments and unforgettable experiences.</p>
+                    <div class="socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="menu.html">Menu</a>
+                    <a href="book-table.html">Reservation</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="col-6 col-lg-2">
+                    <h4>Contact</h4>
+                    <a href="tel:01117844364"><i class="fa-solid fa-phone"></i> 01117844364</a>
+                    <a href="mailto:hello@foodlovers.com"><i class="fa-solid fa-envelope"></i> Email us</a>
+                </div>
+                <div class="col-lg-3">
+                    <h4>Opening Hours</h4>
+                    <p>Monday - Sunday</p>
+                    <strong>10:00 AM - 12:00 AM</strong>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Food Lovers. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="auth.js"></script>
+    <script src="js/Home-PopularDishes.js"></script>
+    <script src="./bootstrap.bundle.js"></script>
+
+    <script src="js/cart.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+/* ===== Register Page (extends login.css) ===== */
+
+.register-card .login-field {
+    margin-bottom: 14px;
+}
+
+.register-card .error {
+    display: block;
+    min-height: 16px;
+    font-size: 12px;
+    color: #ff8a9a;
+    margin-top: 4px;
+}
+
+.register-card .login-field input.invalid {
+    border-color: #ff8a9a;
+    background: rgba(255, 138, 154, 0.08);
+}
+
+/* Terms and conditions checkbox */
+.register-card .terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    margin-top: 6px;
+    margin-bottom: 4px;
+    font-size: 13px;
+    color: white;
+}
+
+.register-card .terms input[type="checkbox"] {
+    accent-color: var(--pink);
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.register-card .terms label {
+    color: rgba(255, 255, 255, 0.85);
+    cursor: pointer;
+    line-height: 1.4;
+}
+
+/* Success / error message under the form */
+.register-card .message {
+    text-align: center;
+    font-size: 13.5px;
+    min-height: 18px;
+    margin: 10px 0 4px;
+}
+
+.register-card .message.success {
+    color: #7ee2a8;
+}
+
+.register-card .message.error {
+    color: #ff8a9a;
+}
+
+.register-card .login-submit {
+    margin-top: 6px;
+}
+
+.switch-page {
+    text-align: center;
+    font-size: 13.5px;
+    color: white;
+    margin-top: 22px;
+}
+
+.switch-page a {
+    color: var(--pink);
+    font-weight: 600;
+}
+
+.switch-page a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 575px) {
+    .register-card {
+        padding: 28px 22px;
+    }
+}

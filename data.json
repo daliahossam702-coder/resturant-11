@@ -1,0 +1,400 @@
+{
+  "restaurant": {
+    "id": 1,
+    "name": "Gailak Restaurant",
+    "description": "A modern restaurant serving delicious Egyptian and international cuisine.",
+    "logo": "images/logo.png",
+    "coverImage": "images/restaurant-cover.jpg",
+    "phone": "+20 100 123 4567",
+    "email": "info@gailak.com",
+    "address": "Assiut, Egypt",
+    "openingHours": {
+      "monday": "10:00 AM - 11:00 PM",
+      "tuesday": "10:00 AM - 11:00 PM",
+      "wednesday": "10:00 AM - 11:00 PM",
+      "thursday": "10:00 AM - 11:00 PM",
+      "friday": "01:00 PM - 12:00 AM",
+      "saturday": "10:00 AM - 12:00 AM",
+      "sunday": "10:00 AM - 11:00 PM"
+    },
+    "rating": 4.8,
+    "totalReviews": 245
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Burgers",
+      "image": "images/categories/burgers.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Pizza",
+      "image": "images/categories/pizza.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Pasta",
+      "image": "images/categories/pasta.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Chicken",
+      "image": "images/categories/chicken.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Desserts",
+      "image": "images/categories/desserts.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Drinks",
+      "image": "images/categories/drinks.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Steak",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+    },
+    {
+      "id": 8,
+      "name": "Sides",
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80"
+    }
+  ],
+  "menu": [
+    {
+      "id": 101,
+      "name": "Classic Beef Burger",
+      "description": "Grilled beef burger with lettuce, tomato, onion and special sauce.",
+      "price": 180,
+      "categoryId": 1,
+      "image": "https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Beef patty",
+        "Lettuce",
+        "Tomato",
+        "Onion",
+        "Special sauce",
+        "Brioche bun"
+      ],
+      "calories": 620
+    },
+    {
+      "id": 102,
+      "name": "Chicken Burger",
+      "description": "Crispy chicken breast with lettuce, cheese and special sauce.",
+      "price": 160,
+      "categoryId": 1,
+      "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Chicken breast",
+        "Lettuce",
+        "Cheese",
+        "Special sauce",
+        "Bun"
+      ],
+      "calories": 540
+    },
+    {
+      "id": 103,
+      "name": "Margherita Pizza",
+      "description": "Classic pizza with tomato sauce, mozzarella and fresh basil.",
+      "price": 150,
+      "categoryId": 2,
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.5,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Mozzarella cheese",
+        "Tomato sauce",
+        "Fresh basil",
+        "Olive oil",
+        "Pizza dough"
+      ],
+      "calories": 780
+    },
+    {
+      "id": 104,
+      "name": "Chicken BBQ Pizza",
+      "description": "Grilled chicken, mozzarella cheese, BBQ sauce and onions.",
+      "price": 210,
+      "categoryId": 2,
+      "image": "https://images.unsplash.com/photo-1594007654729-407eedc4be65?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.9,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Chicken",
+        "BBQ sauce",
+        "Mozzarella cheese",
+        "Red onion",
+        "Pizza dough"
+      ],
+      "calories": 860
+    },
+    {
+      "id": 105,
+      "name": "Creamy Alfredo Pasta",
+      "description": "Penne pasta with creamy Alfredo sauce and grilled chicken.",
+      "price": 175,
+      "categoryId": 3,
+      "image": "https://images.unsplash.com/photo-1608219992759-8d74ed8d76eb?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Fettuccine pasta",
+        "Cream sauce",
+        "Parmesan cheese",
+        "Garlic",
+        "Butter"
+      ],
+      "calories": 710
+    },
+    {
+      "id": 106,
+      "name": "Spaghetti Bolognese",
+      "description": "Spaghetti pasta with rich tomato sauce and seasoned minced beef.",
+      "price": 165,
+      "categoryId": 3,
+      "image": "https://images.unsplash.com/photo-1551892374-ecf8754cf8b0?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.6,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Spaghetti",
+        "Beef mince",
+        "Tomato sauce",
+        "Onion",
+        "Garlic",
+        "Parmesan"
+      ],
+      "calories": 690
+    },
+    {
+      "id": 107,
+      "name": "Chicken Caesar Salad",
+      "description": "Fresh lettuce with grilled chicken, parmesan cheese and Caesar dressing.",
+      "price": 130,
+      "categoryId": 4,
+      "image": "https://images.unsplash.com/photo-1546793665-c74683f339c1?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.4,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Grilled chicken",
+        "Romaine lettuce",
+        "Parmesan cheese",
+        "Croutons",
+        "Caesar dressing"
+      ],
+      "calories": 430
+    },
+    {
+      "id": 108,
+      "name": "Crispy Chicken Wings",
+      "description": "Golden crispy chicken wings served with our special sauce.",
+      "price": 145,
+      "categoryId": 4,
+      "image": "https://images.unsplash.com/photo-1527477396000-e27163b481c2?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.8,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Chicken wings",
+        "Spices",
+        "Hot sauce",
+        "Butter"
+      ],
+      "calories": 560
+    },
+    {
+      "id": 109,
+      "name": "Grilled Chicken",
+      "description": "Tender grilled chicken breast served with vegetables and special sauce.",
+      "price": 220,
+      "categoryId": 4,
+      "image": "https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Chicken breast",
+        "Olive oil",
+        "Garlic",
+        "Herbs",
+        "Lemon"
+      ],
+      "calories": 390
+    },
+    {
+      "id": 110,
+      "name": "Beef Steak",
+      "description": "Juicy grilled beef steak served with roasted vegetables.",
+      "price": 320,
+      "categoryId": 7,
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.9,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Beef steak",
+        "Butter",
+        "Garlic",
+        "Rosemary",
+        "Black pepper"
+      ],
+      "calories": 650
+    },
+    {
+      "id": 111,
+      "name": "French Fries",
+      "description": "Crispy golden French fries with a touch of sea salt.",
+      "price": 70,
+      "categoryId": 8,
+      "image": "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.3,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Potatoes",
+        "Vegetable oil",
+        "Salt"
+      ],
+      "calories": 380
+    },
+    {
+      "id": 112,
+      "name": "Onion Rings",
+      "description": "Crispy golden onion rings served with special dipping sauce.",
+      "price": 80,
+      "categoryId": 8,
+      "image": "https://images.unsplash.com/photo-1639024471283-03518883512d?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.2,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Onion",
+        "Flour",
+        "Breadcrumbs",
+        "Vegetable oil"
+      ],
+      "calories": 420
+    },
+    {
+      "id": 113,
+      "name": "Chocolate Cake",
+      "description": "Rich chocolate cake topped with creamy chocolate sauce.",
+      "price": 110,
+      "categoryId": 5,
+      "image": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.9,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Dark chocolate",
+        "Flour",
+        "Butter",
+        "Eggs",
+        "Sugar"
+      ],
+      "calories": 480
+    },
+    {
+      "id": 114,
+      "name": "Cheesecake",
+      "description": "Creamy cheesecake with a buttery biscuit base and fresh berries.",
+      "price": 120,
+      "categoryId": 5,
+      "image": "https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.7,
+      "isPopular": false,
+      "isAvailable": true,
+      "ingredients": [
+        "Cream cheese",
+        "Biscuit base",
+        "Sugar",
+        "Vanilla",
+        "Berries"
+      ],
+      "calories": 510
+    },
+    {
+      "id": 115,
+      "name": "Fresh Lemonade",
+      "description": "Refreshing homemade lemonade with fresh lemon and mint.",
+      "price": 60,
+      "categoryId": 6,
+      "image": "https://images.unsplash.com/photo-1523677011781-c91d1bbe2f9e?auto=format&fit=crop&w=800&q=80",
+      "rating": 4.5,
+      "isPopular": true,
+      "isAvailable": true,
+      "ingredients": [
+        "Fresh lemon",
+        "Water",
+        "Sugar",
+        "Mint"
+      ],
+      "calories": 120
+    }
+  ],
+  "offers": [
+    {
+      "id": 1,
+      "title": "Family Combo",
+      "description": "2 Burgers + 2 Fries + 2 Drinks",
+      "oldPrice": 500,
+      "price": 399,
+      "discount": 20,
+      "image": "images/offers/family-combo.jpg",
+      "validUntil": "2026-08-31"
+    },
+    {
+      "id": 2,
+      "title": "Pizza Deal",
+      "description": "2 Large Pizzas + 2 Drinks",
+      "oldPrice": 550,
+      "price": 449,
+      "discount": 18,
+      "image": "images/offers/pizza-deal.jpg",
+      "validUntil": "2026-08-25"
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "userName": "Ahmed Mohamed",
+      "rating": 5,
+      "comment": "Amazing food and excellent service!",
+      "date": "2026-08-01"
+    },
+    {
+      "id": 2,
+      "userName": "Sara Ali",
+      "rating": 4,
+      "comment": "The food was delicious and arrived quickly.",
+      "date": "2026-07-28"
+    },
+    {
+      "id": 3,
+      "userName": "Omar Hassan",
+      "rating": 5,
+      "comment": "The BBQ pizza is absolutely amazing.",
+      "date": "2026-07-25"
+    }
+  ],
+  "socialMedia": {
+    "facebook": "#",
+    "instagram": "#",
+    "twitter": "#",
+    "tiktok": "#"
+  }
+}
