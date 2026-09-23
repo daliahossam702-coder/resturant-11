@@ -1,5 +1,4 @@
 
-     
         const counters = document.querySelectorAll(".counter");
         let started = false;
 

@@ -1,6 +1,6 @@
 const PopularMenu = document.getElementById("PopularMenu");
 
-fetch("https://mocki.io/v1/30a66682-98b6-47ff-9a8a-09c56d44a1f7")
+fetch("data.json")
   .then(response => {
     if (!response.ok) {
       throw new Error("http error! status:${response.status}")
