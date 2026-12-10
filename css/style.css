@@ -34,12 +34,12 @@ a {
 }
 
 .navbar {
-    padding: 22px 0;
+  padding: 22px 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   background:
-    linear-gradient(90deg, rgba(12, 7, 6, .88) 0%, rgba(12, 7, 6, .66) 48%, rgba(12, 7, 6, .22) 100%);
+  linear-gradient(90deg, rgba(12, 7, 6, .88) 0%, rgba(12, 7, 6, .66) 48%, rgba(12, 7, 6, .22) 100%);
   cursor: pointer;
   position: fixed;
   top: 0px;
@@ -465,7 +465,6 @@ a {
 /* ================================
    USER NAME
 ================================ */
-
 .user-area {
     display: flex;
     align-items: center;
@@ -490,8 +489,6 @@ a {
     transition: .3s ease;
 
 }
-
-
 
 .user-name::after {
     content: "";
@@ -542,7 +539,6 @@ a {
   opacity: 1 !important;
 }
 
-
 .hero {
   min-height: 100vh;
   position: relative;
@@ -552,7 +548,6 @@ a {
   color: #fff;
   overflow: hidden;
 }
-
 
 .eyebrow,
 .section-heading span,
@@ -1021,6 +1016,7 @@ footer strong {
   .nav-actions {
     padding: 15px 0
   }
+ 
 
   .hero-food {
     margin-top: 40px
@@ -1053,6 +1049,7 @@ footer strong {
   .hero {
     text-align: center
   }
+ 
 
   .hero-text {
     margin: auto
@@ -1116,10 +1113,11 @@ footer strong {
     margin-top: 25px
   }
 }
+
 /* =================================================================================
 ==========================================About Page: Page Banner====================
 ==================================================================================== */
-.page-banner {
+ .page-banner {
   min-height: 46vh;
   display: flex;
   align-items: center;
@@ -1171,8 +1169,7 @@ footer strong {
   color: var(--pink);
   font-weight: 600;
 }
-
-
+ 
 
 /* =================================================================================
 ==========================================About Page: About Restaurant===============
@@ -1315,8 +1312,6 @@ footer strong {
     padding-bottom: 20px;
   }
 }
-
-
 
 /* =================================================================================
 ========================Menu page ==================================================
@@ -1921,6 +1916,12 @@ a.card-title-link h2 {
     flex-direction: column;
     align-items: stretch;
   }
+
+   .nav-actions {
+        margin-top: 15px;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
 
   .results-info {
     margin-left: 0;

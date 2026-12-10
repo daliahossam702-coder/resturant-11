@@ -111,7 +111,7 @@ body {
    RESPONSIVE
 ================================ */
 
-@media (max-width: 991px) {
+/* @media (max-width: 991px) {
 
     .contact-container {
         max-width: 90%;
@@ -450,9 +450,6 @@ body {
         font-size: 48px;
     }
 
-    .contact-page > .container {
-        margin-top: -25px;
-    }
 
     .contact-card {
         padding: 28px;
@@ -517,27 +514,25 @@ body {
         font-size: 34px;
     }
 
-    .contact-page > .container {
-        margin-top: -15px;
-    }
+   
 
-    .contact-card {
+     .contact-card {
         padding: 22px 17px;
-    }
+    } 
 
     .form-card input {
         height: 46px;
-    }
+    } 
 
     .mini-card {
         padding: 23px 18px;
-    }
+    } 
 
-    .contact-footer {
+     .contact-footer {
         text-align: center;
-    }
+    } 
 
     .contact-footer .container {
         justify-content: center !important;
     }
-}
+} 

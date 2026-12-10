@@ -133,7 +133,7 @@
 
 .faq-support-card {
   margin: auto;
-  width: 600px;
+  width: 400px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -171,7 +171,6 @@
 }
 
 .faq-support-blob.blob-1 {
-  width: 160px;
   height: 160px;
   top: -60px;
   right: -50px;
@@ -184,7 +183,7 @@
   bottom: -60px;
   left: -50px;
   background: radial-gradient(circle, #f4b4cb 0%, transparent 70%);
-}
+} 
 
 .faq-support-icon {
   width: 76px;
