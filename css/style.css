@@ -589,6 +589,13 @@ a {
   margin: 18px 0;
 }
 
+@media (max-width: 767px) {
+    .hero .eyebrow {
+        display: block;
+        margin-top: 100px !important;
+    }
+}
+
 .hero h1 span {
   color: #f18aaf
 }
@@ -1331,6 +1338,23 @@ footer strong {
 
 
 
+@media (max-width: 767px) {
+    .about-section .container {
+        max-width: 100%;
+        padding-left: 0 !important;
+        padding-right: 0 !important;
+    }
+
+    .about-section .row {
+        margin-left: 0;
+        margin-right: 0;
+    }
+
+    .about-section .row > * {
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
 
 /* =================================================================================
 ========================Menu page ==================================================
@@ -1930,29 +1954,6 @@ a.card-title-link h2 {
 }
 
 
-@media (max-width: 768px) {
-  .filters {
-    flex-direction: column;
-    align-items: stretch;
-  }
-
-   .nav-actions {
-        margin-top: 15px;
-        justify-content: center;
-        flex-wrap: wrap;
-    }
-
-  .results-info {
-    margin-left: 0;
-    text-align: center;
-  }
-
-  .menu-container {
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: 20px;
-  }
-}
-
 @media (max-width: 480px) {
   .menu-container {
     grid-template-columns: 1fr;
@@ -1960,4 +1961,24 @@ a.card-title-link h2 {
 }
 
 
- 
+ @media (max-width: 767px) {
+
+    .filters {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px !important;
+    }
+
+    .search-box {
+        flex: none !important;
+        width: 100%;
+        margin-bottom: 0 !important;
+    }
+
+    .filter-group {
+        width: 100%;
+        margin-top: 0 !important;
+    }
+
+}
