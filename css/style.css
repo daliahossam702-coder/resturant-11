@@ -47,7 +47,6 @@ a {
 
 }
 
-
 .navbar-brand {
   color: #fff !important;
   font-size: 25px;
@@ -93,6 +92,26 @@ a {
 .nav-link:hover:after,
 .nav-link.active:after {
   transform: scaleX(1)
+}
+
+@media (max-width: 991px) {
+  .navbar-nav .nav-link {
+    display: inline-block !important;
+    width: fit-content !important;
+  }
+
+  .navbar-nav .nav-link::after {
+    left: 0;
+    right: 0;
+  }
+
+  .navbar-nav .nav-link.active {
+    border-bottom: none !important;
+  }
+
+  .navbar-nav .nav-link.active::after {
+    transform: scaleX(1);
+  }
 }
 
 .nav-actions {
@@ -771,7 +790,6 @@ a {
   transform: scale(1.07);
 }
 
-
 .card-contant {
   padding: 22px 20px 20px;
   display: flex;
@@ -856,7 +874,6 @@ a {
   height: 100%;
   object-fit: cover
 }
-
 
 /* ====================Our Chefs========================
 =======================================================
@@ -1006,7 +1023,6 @@ footer strong {
   margin-top: 45px;
   padding-top: 20px
 }
-
 
 @media(max-width:991px) {
   .navbar {
@@ -1312,6 +1328,9 @@ footer strong {
     padding-bottom: 20px;
   }
 }
+
+
+
 
 /* =================================================================================
 ========================Menu page ==================================================
